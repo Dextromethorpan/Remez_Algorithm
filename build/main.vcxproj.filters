@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Desktop\Digital_Signal_Processing\EPFL\Mathematics\Presentation\Presentation19\Implementation\buildRemezSystem\buildRemezSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Desktop\Digital_Signal_Processing\EPFL\Mathematics\Presentation\Presentation19\Implementation\evalPoly\evalPoly.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Desktop\Digital_Signal_Processing\EPFL\Mathematics\Presentation\Presentation19\Implementation\findExtremalPoints\findExtremalPoints.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Desktop\Digital_Signal_Processing\EPFL\Mathematics\Presentation\Presentation19\Implementation\gaussianElimination\gaussianElimination.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Desktop\Digital_Signal_Processing\EPFL\Mathematics\Presentation\Presentation19\Implementation\hasConverged\hasConverged.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Desktop\Digital_Signal_Processing\EPFL\Mathematics\Presentation\Presentation19\Implementation\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Desktop\Digital_Signal_Processing\EPFL\Mathematics\Presentation\Presentation19\Implementation\remez\remez.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Desktop\Digital_Signal_Processing\EPFL\Mathematics\Presentation\Presentation19\Implementation\remezIteration\remezIteration.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Desktop\Digital_Signal_Processing\EPFL\Mathematics\Presentation\Presentation19\Implementation\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{8DA31109-0FFC-3B8A-A964-F577ECD6CFDA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

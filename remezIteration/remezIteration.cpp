@@ -1,7 +1,8 @@
 #include <vector>
 #include <functional>
-#include "gaussianElimination.cpp"
-#include "buildRemezSystem.cpp"
+#include "../gaussianElimination/gaussianElimination.h"
+#include "../buildRemezSystem/buildRemezSystem.h"
+#include "remezIteration.h"
 
 
 void remezIteration(const std::function<double(double)>& f,

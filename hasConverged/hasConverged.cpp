@@ -1,5 +1,6 @@
 #include <vector>
 #include <cmath>
+#include "hasConverged.h"
 
 using namespace std;
 

@@ -1,7 +1,9 @@
 #include <vector>
 #include <functional>
-#include "evalPoly.cpp"
+#include "../evalPoly/evalPoly.h"
 #include <cmath>
+#include "findExtremalPoints.h"
+#include <algorithm>
 
 std::vector<double> findExtremalPoints(
     const std::function<double(double)>& f,

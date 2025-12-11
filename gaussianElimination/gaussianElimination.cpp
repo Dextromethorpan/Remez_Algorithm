@@ -1,5 +1,6 @@
 #include <vector>
 #include <cmath>
+#include "gaussianElimination.h"
 
 
 bool gaussianElimination(std::vector<std::vector<double>>& A,

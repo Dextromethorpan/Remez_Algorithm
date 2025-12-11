@@ -1,5 +1,6 @@
 #include <functional>
 #include <vector>
+#include "buildRemezSystem.h"
 
 void buildRemezSystem(const std::function<double(double)>& f,
                       const std::vector<double>& xExt,

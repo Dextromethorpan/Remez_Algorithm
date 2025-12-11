@@ -1,7 +1,12 @@
+#ifndef M_PI
+#define M_PI 3.14159265358979323846
+#endif
+
+
 #include <iostream>
 #include <cmath>
-#include "evalPoly.cpp"
-#include "remez.cpp"
+#include "evalPoly/evalPoly.h"
+#include "remez/remez.h"
 
 using namespace std;
 

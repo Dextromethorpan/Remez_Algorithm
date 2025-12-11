@@ -1,0 +1,10 @@
+^C:\DESKTOP\DIGITAL_SIGNAL_PROCESSING\EPFL\MATHEMATICS\PRESENTATION\PRESENTATION19\IMPLEMENTATION\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Desktop/Digital_Signal_Processing/EPFL/Mathematics/Presentation/Presentation19/Implementation -BC:/Desktop/Digital_Signal_Processing/EPFL/Mathematics/Presentation/Presentation19/Implementation/build --check-stamp-file C:/Desktop/Digital_Signal_Processing/EPFL/Mathematics/Presentation/Presentation19/Implementation/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
